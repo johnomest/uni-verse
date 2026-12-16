@@ -26,7 +26,7 @@
 
 ## 4. Заведи GitHub
 
-Аккаунт на [github.com/signup](https://github.com/signup), включи двухфакторную аутентификацию. Логин и пароль запиши — они понадобятся.
+Аккаунт на [github.com/signup](https://github.com/signup), включи двухфакторную аутентификацию.
 
 ---
 
